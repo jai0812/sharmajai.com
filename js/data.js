@@ -359,6 +359,17 @@ const PAPERS = [
    is set; they crop from the top.                                          */
 const PRODUCTS = [
   {
+    name: 'BrowserPool',
+    url: 'https://browserpool.sharmajai.com',
+    host: 'browserpool.sharmajai.com',
+    repo: 'https://github.com/jai0812/browserpool',
+    shot: 'assets/products/browserpool.jpg',
+    shotAlt: 'BrowserPool home page: "Keep enough browsers ready. Stop paying for the rest." After a surge, the ordinary autoscaler holds 56 spare browsers and BrowserPool holds 9',
+    summary: 'An autoscaler that forecasts demand to decide how many cloud browsers to keep ready. Tested in simulation against tuned ordinary autoscalers, including where forecasting doesn\'t help.',
+    facts: [['36.6%', 'less avoidable cost on surges'], ['6.3%', 'off the whole bill'], ['341', 'automated tests']],
+    tech: ['Python', 'LightGBM', 'FastAPI', 'Prometheus', 'Grafana', 'JavaScript']
+  },
+  {
     name: 'SharmaJai Job Portal',
     url: 'https://jobs.sharmajai.com',
     host: 'jobs.sharmajai.com',
@@ -408,6 +419,11 @@ const CERTS = [
 /* `featured` links a case study, `live` a running site, `repo` the code.
    Leave `repo` empty for private work and the card says so instead.         */
 const PROJECTS = [
+  { name: 'BrowserPool', cat: 'Machine learning', featured: '', live: 'https://browserpool.sharmajai.com',
+    desc: 'ML infrastructure: a predictive autoscaler for pools of single-use cloud browsers. In a locked final test on simulated demand it cut avoidable cost by 36.6% on surges, 13.8% on mixed demand and 10.1% on scheduled batches. Smooth demand saw almost no difference.',
+    stat: '−36.6% avoidable cost, simulated', tech: ['Python', 'LightGBM', 'FastAPI', 'Prometheus', 'Grafana', 'Playwright'],
+    repo: 'https://github.com/jai0812/browserpool' },
+
   { name: 'SharmaJai Job Portal', cat: 'Full-stack products', featured: '', live: 'https://jobs.sharmajai.com',
     desc: 'Job search built from employers\' own career sites: 526 sites and 43 job lists checked every 10–30 minutes, de-duplicated into one table, with USCIS H-1B approval history for every US employer and per-user application tracking.',
     stat: 'Live · ~200k open jobs', tech: ['Python', 'FastAPI', 'SQLite', 'JavaScript', 'Apify'],
@@ -512,6 +528,18 @@ const PROJECTS = [
 const L = (layer, nodes, hl) => ({ layer: layer, nodes: nodes, hl: !!hl });
 
 const ARCH = {
+  'BrowserPool': {
+    note: 'The autoscaler sees only what a real operator could see: future demand stays hidden inside the engine. If a forecast is missing, invalid, out of date or worse than a moving average, an ordinary autoscaler takes over.',
+    layers: [
+      L('Demand', [['Scenarios', '14 patterns · limits · prices'], ['Trace generator', 'identical requests for every autoscaler']]),
+      L('Forecast', [['Features', '31 signals · past data only'], ['Models', 'LightGBM or simpler · retrained daily'], ['Guard', 'falls back when the forecast is poor']]),
+      L('Decide', [['Autoscaler', 'how many spares, every 15 seconds']], true),
+      L('Simulate', [['Pool engine', 'starts · queues · failures · capacity'], ['Exact ledger', 'every second and dollar']]),
+      L('Evaluate', [['Locked final test', '10 seeds · opened once'], ['Changed assumptions', '11 variations']]),
+      L('Serve', [['Website', 'browserpool.sharmajai.com'], ['FastAPI', 'local API'], ['Grafana', 'live dashboard']])
+    ]
+  },
+
   'SharmaJai Job Portal': {
     note: 'Two refresh lanes share one database: top companies and GitHub lists every 10 minutes, everything else every 30. Job lists are built in short-lived streaming processes, which keeps peak memory near 90 MB on a small server, and a self-check every 5 minutes restarts the app cleanly if it ever loses its files.',
     layers: [
