@@ -116,9 +116,9 @@ const WORK = {
                 'Computer Vision in AI (Image Processing, GANs, Diffusion)', 'Big Data Analytics (PySpark, AWS)']
     },
     {
-      degree: 'B.Tech, Computer Science & Engineering',
-      school: 'Guru Nanak Dev University',
-      location: 'Amritsar, India',
+      degree: 'Bachelor\'s degree, Computer Science',
+      school: '',
+      location: '',
       period: 'Jun 2021 — May 2025',
       detail: 'GPA 3.38/4. Focus: machine learning, data science, computer networks, data structures.',
       courses: []

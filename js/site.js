@@ -624,7 +624,7 @@
         '<div class="tl__header">' +
           '<span class="tl__period">' + esc(e.period) + '</span>' +
           '<h3>' + esc(e.degree) + '</h3>' +
-          '<p class="tl__where">' + esc(e.school) + ' · ' + esc(e.location) + '</p>' +
+          ([e.school, e.location].filter(Boolean).length ? '<p class="tl__where">' + [e.school, e.location].filter(Boolean).map(esc).join(' · ') + '</p>' : '') +
         '</div>' +
         (e.detail ? '<p style="color:var(--text-secondary);font-size:0.95rem">' + esc(e.detail) + '</p>' : '') +
         (e.courses.length ? '<div class="chips">' + e.courses.map(function (c) {
@@ -657,7 +657,7 @@
       return '<div class="tl reveal">' +
         '<span class="tl__period">' + esc(e.period) + '</span>' +
         '<h3>' + esc(e.degree) + '</h3>' +
-        '<p class="tl__where">' + esc(e.school) + ' · ' + esc(e.location) + '</p>' +
+        ([e.school, e.location].filter(Boolean).length ? '<p class="tl__where">' + [e.school, e.location].filter(Boolean).map(esc).join(' · ') + '</p>' : '') +
         (e.detail ? '<p style="color:var(--text-secondary);font-size:0.95rem">' + esc(e.detail) + '</p>' : '') +
         (e.courses.length ? '<div class="chips">' + e.courses.map(function (c) {
           return '<span class="chip">' + esc(c) + '</span>'; }).join('') + '</div>' : '') +
