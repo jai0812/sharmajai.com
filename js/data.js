@@ -38,7 +38,7 @@ const SITE = {
 
    Copy this shape per role:
    {
-     title: 'Data Science Intern',
+     title: 'Role title',
      company: 'Company Name',
      location: 'Boston, MA',
      start: 'Jun 2025', end: 'Aug 2025',
@@ -68,30 +68,11 @@ const WORK = {
       tech: ['Azure ML', 'Machine learning', 'Business intelligence', 'Statistical modeling', 'SQL', 'Python']
     },
     {
-      company: 'Innova Solutions',
-      location: 'Hyderabad, India',
-      type: 'Full-time',
-      start: 'Feb 2023', end: 'Aug 2025',
-      positions: [
-        {
-          title: 'Senior Data Analyst',
-          start: 'Jan 2025', end: 'Aug 2025', mode: 'Remote',
-          bullets: ['Advanced statistical analytics and engineering data management, translating complex datasets into actionable business intelligence.']
-        },
-        {
-          title: 'Data Analyst',
-          start: 'Feb 2023', end: 'Dec 2024', mode: 'On-site',
-          bullets: ['Data processing, quantitative analysis, reporting and structured data management in support of analytical workflows.']
-        }
-      ],
-      tech: ['Engineering data management', 'Statistical data analysis', 'Business intelligence']
-    },
-    {
       title: 'Research Assistant',
       company: 'AI & Computer Vision (AICV) Lab, Boston University',
       team: 'With Dr. Ming Zhang',
       location: 'Boston, MA',
-      type: 'Part-time',
+      type: 'Research work',
       start: 'Jan 2026', end: 'May 2026',
       bullets: [
         'Deep-learning research with Dr. Ming Zhang on medical image analysis for knee osteoarthritis: U-Net bone-segmentation models on knee MRI to support automated osteoarthritis assessment.',
@@ -114,14 +95,6 @@ const WORK = {
       courses: ['Statistical Machine Learning', 'Mathematical Machine Learning', 'Data Science with Python',
                 'Financial Analytics', 'Database Design (PostgreSQL) and Data Mining', 'Generative AI and Agentic AI',
                 'Computer Vision in AI (Image Processing, GANs, Diffusion)', 'Big Data Analytics (PySpark, AWS)']
-    },
-    {
-      degree: 'Bachelor\'s degree, Computer Science',
-      school: '',
-      location: '',
-      period: 'Jun 2021 — May 2025',
-      detail: 'GPA 3.38/4. Focus: machine learning, data science, computer networks, data structures.',
-      courses: []
     }
   ]
 };
@@ -384,7 +357,8 @@ const PRODUCTS = [
 /* ============================ CERTIFICATIONS ============================== */
 const CERTS = [
   { name: 'Bloomberg Spreadsheet Analysis', issuer: 'Bloomberg', date: 'Dec 2026',
-    id: '', url: '' },
+    id: 'RQ3Fbet3459FfKknEQTmhm1h',
+    url: 'https://portal.bloombergforeducation.com/certificates/RQ3Fbet3459FfKknEQTmhm1h' },
   { name: 'Bloomberg Market Concepts', issuer: 'Bloomberg', date: 'Oct 2026',
     id: 'fEkaXS1Unb6L6wPZYUfAwLyb',
     url: 'https://portal.bloombergforeducation.com/certificates/fEkaXS1Unb6L6wPZYUfAwLyb' },
@@ -486,8 +460,8 @@ const PROJECTS = [
     repo: 'https://github.com/jai0812/InventaBill' },
 
   { name: 'Insighta Platform', cat: 'Tools', featured: '',
-    desc: 'Survey research platform with a verified-participant engine, tiered verification and payout gating.',
-    stat: 'Full-stack service', tech: ['FastAPI', 'SQLAlchemy', 'Jinja2'],
+    desc: 'Contribution to a survey research platform: a verified-participant engine with tiered identity, eligibility and response-quality checks, ML-driven response verification, and payout gating so studies only pay for clean responses.',
+    stat: 'Contribution · verification engine', tech: ['FastAPI', 'SQLAlchemy', 'Jinja2'],
     repo: '' },
 
   { name: 'Text Editor on a Linked List', cat: 'Tools', featured: '',
