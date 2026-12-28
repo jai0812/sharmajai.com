@@ -68,6 +68,25 @@ const WORK = {
       tech: ['Azure ML', 'Machine learning', 'Business intelligence', 'Statistical modeling', 'SQL', 'Python']
     },
     {
+      company: 'Innova Solutions',
+      location: 'Hyderabad, India',
+      type: 'Full-time',
+      start: 'Feb 2023', end: 'Aug 2025',
+      positions: [
+        {
+          title: 'Senior Data Analyst',
+          start: 'Jan 2025', end: 'Aug 2025', mode: 'Remote',
+          bullets: ['Advanced statistical analytics and engineering data management, translating complex datasets into actionable business intelligence.']
+        },
+        {
+          title: 'Data Analyst',
+          start: 'Feb 2023', end: 'Dec 2024', mode: 'On-site',
+          bullets: ['Data processing, quantitative analysis, reporting and structured data management in support of analytical workflows.']
+        }
+      ],
+      tech: ['Engineering data management', 'Statistical data analysis', 'Business intelligence']
+    },
+    {
       title: 'Research Assistant',
       company: 'AI & Computer Vision (AICV) Lab, Boston University',
       team: 'With Dr. Ming Zhang',
