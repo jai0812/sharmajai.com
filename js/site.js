@@ -1,6 +1,6 @@
 /* =============================================================================
    site.js — Modern Interactive Behaviour & Renderers for Jai Sharma
-   Data Scientist & Machine Learning Engineer Portfolio
+   AI Engineer & Applied Data Scientist Portfolio
    ========================================================================== */
 
 (function () {
@@ -35,7 +35,7 @@
           '<div class="brand__mark" aria-hidden="true">JS</div>' +
           '<div class="brand__text">' +
             '<span class="brand__name">Jai Sharma</span>' +
-            '<span class="brand__role">Data Scientist &amp; ML Engineer</span>' +
+            '<span class="brand__role">AI Engineer &amp; Applied Data Scientist</span>' +
           '</div>' +
         '</a>' +
 
@@ -188,6 +188,7 @@
     el.innerHTML = PILLARS.map(function (p, idx) {
       return '<article class="pillar reveal">' +
         '<div class="pillar__icon">' + (icons[idx] || icons[0]) + '</div>' +
+        (p.tier ? '<p class="pillar__tier">' + esc(p.tier) + '</p>' : '') +
         '<h3>' + esc(p.name) + '</h3>' +
         '<p>' + esc(p.body) + '</p>' +
         '<div class="chips">' + p.chips.map(function (c) {
@@ -296,7 +297,7 @@
         '<div class="cert__body">' +
           '<h3>' + esc(c.name) + '</h3>' +
           '<p class="cert__issuer">' + esc(c.issuer) + ' · ' + esc(c.date) + '</p>' +
-          '<p class="cert__id">ID ' + esc(c.id) + '</p>' +
+          (c.id ? '<p class="cert__id">ID ' + esc(c.id) + '</p>' : '') +
         '</div>' + verify +
       '</article>';
     }).join('');
@@ -584,16 +585,31 @@
   /* ------------------- Interactive Experience Switcher -------------------- */
   render.experience = function (el) {
     const rolesOnly = el.dataset.mode === 'roles';
+    const span = function (o) { return o.period || (o.start && o.end ? o.start + ' — ' + o.end : o.start || o.end || ''); };
+    const list = function (items) {
+      return items && items.length ? '<ul class="tl__bullets">' + items.map(function (b) {
+        return '<li>' + esc(b) + '</li>'; }).join('') + '</ul>' : '';
+    };
     let rolesHTML = '<div class="timeline" id="exp-roles">' + WORK.roles.map(function (r, i) {
-      const period = r.period || (r.start && r.end ? r.start + ' — ' + r.end : r.start || r.end || '');
+      const period = span(r);
+      const meta = [r.type, r.location].filter(Boolean).map(esc).join(' · ');
+      const grouped = r.positions && r.positions.length;
+      const body = grouped
+        ? '<ol class="tl__steps">' + r.positions.map(function (pos) {
+            return '<li class="tl__step">' +
+              '<div class="tl__steph"><h4>' + esc(pos.title) + '</h4>' +
+              '<span class="tl__stepmeta">' + esc(span(pos)) + (pos.mode ? ' · ' + esc(pos.mode) : '') + '</span></div>' +
+              list(pos.bullets) +
+            '</li>';
+          }).join('') + '</ol>'
+        : list(r.bullets);
       return '<div class="tl reveal' + (i === 0 ? ' tl--now' : '') + '">' +
         '<div class="tl__header">' +
           (period ? '<span class="tl__period">' + esc(period) + '</span>' : '') +
-          '<h3>' + esc(r.title) + '</h3>' +
-          '<p class="tl__where">' + esc(r.company) + (r.location ? ' · ' + esc(r.location) : '') + '</p>' +
+          '<h3>' + esc(grouped ? r.company : r.title) + '</h3>' +
+          '<p class="tl__where">' + (grouped ? '' : esc(r.company) + (r.team ? ' · ' + esc(r.team) : '') + (meta ? ' · ' : '')) + meta + '</p>' +
         '</div>' +
-        (r.bullets && r.bullets.length ? '<ul class="tl__bullets">' + r.bullets.map(function (b) {
-          return '<li>' + esc(b) + '</li>'; }).join('') + '</ul>' : '') +
+        body +
         (r.tech && r.tech.length ? '<div class="chips">' + r.tech.map(function (t) {
           return '<span class="chip">' + esc(t) + '</span>'; }).join('') + '</div>' : '') +
         (r.image ? '<figure class="tl__fig">' +

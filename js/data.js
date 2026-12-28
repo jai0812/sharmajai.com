@@ -11,7 +11,7 @@
 
 const SITE = {
   name: 'Jai Sharma',
-  role: 'Data Scientist · ML Engineer',
+  role: 'AI Engineer & Applied Data Scientist',
   location: 'Boston, MA',
   email: 'sharmajai.us@gmail.com',
   github: 'https://github.com/jai0812',
@@ -50,86 +50,70 @@ const SITE = {
    },
 */
 const WORK = {
+  /* A role with `positions` groups several titles under one company, newest
+     first, so a promotion reads as one progression.                         */
   roles: [
     {
-      title: 'System Engineer',
-      company: 'Boston University College of Communication',
-      location: 'Boston, MA · Part-time',
-      start: 'Oct 2026', end: 'Present',
+      title: 'Data Scientist / Business Intelligence Engineer',
+      company: 'Boston University',
+      team: 'Reporting & Analytics Team (RAT\'s)',
+      location: 'Boston, MA · On-site',
+      type: 'Full-time',
+      start: 'Oct 2025', end: 'Dec 2026',
       bullets: [
-        'Data architecture and technical support for the College of Communication — keeping its systems, data and tools running for faculty, staff and students.'
+        'Worked within the university\'s Reporting & Analytics Team, turning institutional data into the reports, dashboards and analyses that departments rely on for planning and day-to-day decisions.',
+        'Built and maintained business-intelligence reporting: defining metrics with the people who use them, modelling the underlying data, and keeping figures consistent from one report to the next.',
+        'Developed statistical and machine-learning models in Azure ML to move recurring questions from descriptive reporting toward forecasting and data-driven decision support.'
       ],
-      tech: ['Data architecture', 'Technical support'],
-      image: '',
-      imageAlt: ''
+      tech: ['Azure ML', 'Machine learning', 'Business intelligence', 'Statistical modeling', 'SQL', 'Python']
     },
     {
-      title: 'Data Engineer Intern',
-      company: 'Insighta',
-      location: 'Boston, MA',
-      start: 'May 2026', end: 'Aug 2026',
-      bullets: [
-        'Built ML-driven response verification and payout gating for a survey research platform, so studies only pay for clean, trustworthy responses from confirmed participants.',
-        'Built the tiered verified-participant module — identity, eligibility and response-quality checks — on FastAPI and SQLAlchemy.',
-        'Built the analytics side: participation and response-quality reporting for the researchers running each study.'
+      company: 'Innova Solutions',
+      location: 'Hyderabad, India',
+      type: 'Full-time',
+      start: 'Feb 2023', end: 'Aug 2025',
+      positions: [
+        {
+          title: 'Senior Data Analyst',
+          start: 'Jan 2025', end: 'Aug 2025', mode: 'Remote',
+          bullets: ['Advanced statistical analytics and engineering data management, translating complex datasets into actionable business intelligence.']
+        },
+        {
+          title: 'Data Analyst',
+          start: 'Feb 2023', end: 'Dec 2024', mode: 'On-site',
+          bullets: ['Data processing, quantitative analysis, reporting and structured data management in support of analytical workflows.']
+        }
       ],
-      tech: ['Python', 'FastAPI', 'SQLAlchemy', 'Statistical analysis'],
-      image: 'assets/experience/insighta.jpg',
-      imageAlt: 'Diagram of a four-tier verification funnel — identity, eligibility, response quality, verified — feeding a payout gate that releases only after all four pass'
+      tech: ['Engineering data management', 'Statistical data analysis', 'Business intelligence']
     },
     {
       title: 'Research Assistant',
       company: 'AI & Computer Vision (AICV) Lab, Boston University',
-      location: 'Boston, MA · Part-time',
+      team: 'With Dr. Ming Zhang',
+      location: 'Boston, MA',
+      type: 'Part-time',
       start: 'Jan 2026', end: 'May 2026',
       bullets: [
-        'Deep-learning research on medical image analysis for knee osteoarthritis — building U-Net bone-segmentation models on knee MRI to support automated osteoarthritis assessment.',
+        'Deep-learning research with Dr. Ming Zhang on medical image analysis for knee osteoarthritis: U-Net bone-segmentation models on knee MRI to support automated osteoarthritis assessment.',
         'Handled the full imaging pipeline: DICOM-to-image conversion, mask generation, preprocessing, and training on BU\'s Shared Computing Cluster (GPU).',
-        'The same underlying problem as my hand osteoarthritis research — getting dependable performance out of medical imaging data that is scarce and unevenly labelled.'
+        'The same underlying problem as my hand osteoarthritis research: getting dependable performance out of medical imaging data that is scarce and unevenly labelled.'
       ],
-      tech: ['Python', 'PyTorch', 'TensorFlow', 'LangChain', 'U-Net', 'OpenCV'],
+      tech: ['Python', 'PyTorch', 'U-Net', 'MRI analysis', 'OpenCV'],
       image: 'assets/experience/knee-mri.jpg',
       imageAlt: 'Schematic of a knee joint from the side, with the articular cartilage and tibial plateau marked and a predicted segmentation contour drawn around the femoral condyle'
-    },
-    {
-      title: 'Data Science Intern',
-      company: 'Punjab State Power Corporation Ltd.',
-      location: 'Punjab, India',
-      start: 'Jan 2025', end: 'Jun 2025',
-      bullets: [
-        'Built Python pipelines to clean and analyze operational energy datasets for Punjab\'s state electricity utility.',
-        'Ran exploratory analysis on historical power-consumption data to surface usage trends and inconsistencies, and delivered visual reports for stakeholders.',
-        'Reduced manual entry and proxy attendance through a data-driven tracking system.'
-      ],
-      tech: ['Python', 'Pandas', 'SQL', 'Excel'],
-      image: 'assets/experience/pspcl.jpg',
-      imageAlt: 'Illustrative daily electricity demand curve over 24 hours, with the evening peak highlighted'
-    },
-    {
-      title: 'Research Assistant',
-      company: 'Guru Nanak Dev University',
-      location: 'Amritsar, India',
-      start: 'May 2024', end: 'Aug 2024',
-      bullets: [
-        'Research and software development for iris recognition and biometric identification: image segmentation, feature extraction and Hamming-distance matching.',
-        'Analysis and results contributed to peer-reviewed publications.'
-      ],
-      tech: ['Python', 'OpenCV', 'Image processing', 'Biometrics'],
-      image: '',
-      imageAlt: ''
     }
   ],
 
   education: [
     {
-      degree: 'MS, Applied Data Analytics',
+      degree: 'Master\'s degree, Data Science (Applied Machine Learning)',
       school: 'Boston University',
       location: 'Boston, MA',
-      period: 'Sep 2025 — present',   // confirmed by Jai
-      detail: 'Focus: big data engineering, computer vision, statistical machine learning.',
-      courses: ['CS777 Big Data Analytics', 'CS790 Advanced Computer Vision', 'CS699 Data Mining',
-                'Statistical Machine Learning', 'Mathematical Machine Learning', 'Data Science with Python',
-                'Database Design', 'Generative AI']
+      period: 'Sep 2025 — Jan 2027 (expected)',
+      detail: 'Academic focus on statistical and mathematical machine learning, generative and agentic AI, financial analytics, computer vision, and distributed data processing.',
+      courses: ['Statistical Machine Learning', 'Mathematical Machine Learning', 'Data Science with Python',
+                'Financial Analytics', 'Database Design (PostgreSQL) and Data Mining', 'Generative AI and Agentic AI',
+                'Computer Vision in AI (Image Processing, GANs, Diffusion)', 'Big Data Analytics (PySpark, AWS)']
     },
     {
       degree: 'B.Tech, Computer Science & Engineering',
@@ -145,19 +129,22 @@ const WORK = {
 /* ============================== PILLARS =================================== */
 const PILLARS = [
   {
-    name: 'Data science & analytics',
-    body: 'Real datasets, honest evaluation, statistical testing. I care most about what happens to the minority class — the rows a model is happy to ignore.',
-    chips: ['Python', 'scikit-learn', 'Statsmodels', 'Pandas']
+    name: 'Artificial intelligence & machine learning',
+    tier: 'Primary focus',
+    body: 'Applied machine learning, LLM fine-tuning, agentic systems, predictive modeling, and scalable AI infrastructure.',
+    chips: ['Python', 'PyTorch', 'TensorFlow', 'LangChain', 'PEFT / LoRA', 'RAG', 'Azure ML']
   },
   {
-    name: 'Big data engineering',
-    body: 'Distributed jobs that behave the same on my laptop and on a cloud cluster. Written down to the RDD when the abstraction gets in the way.',
-    chips: ['PySpark', 'AWS EMR', 'S3', 'NumPy']
+    name: 'Quantitative finance & financial AI',
+    tier: 'Secondary focus',
+    body: 'Statistical modeling, financial market analytics, time-series forecasting, and machine learning applied to financial data.',
+    chips: ['Bloomberg Terminal', 'Python', 'SQL', 'Financial analytics', 'Time-series modeling', 'Statistical inference']
   },
   {
-    name: 'Computer vision & applied AI',
-    body: 'Generative models for medical imaging, and retrieval systems running on local LLMs. Research-grade methods, evaluated like production.',
-    chips: ['PyTorch', 'Diffusion', 'LLaMA 3', 'FAISS']
+    name: 'Healthcare AI & computational imaging',
+    tier: 'Research focus',
+    body: 'Deep learning for medical image analysis: diagnostic classification, segmentation, and generative imaging methods.',
+    chips: ['CNNs', 'GANs', 'Diffusion models', 'MRI analysis', 'Biomedical imaging', 'PyTorch']
   }
 ];
 
@@ -396,23 +383,17 @@ const PRODUCTS = [
 
 /* ============================ CERTIFICATIONS ============================== */
 const CERTS = [
+  { name: 'Bloomberg Spreadsheet Analysis', issuer: 'Bloomberg', date: 'Dec 2026',
+    id: '', url: '' },
   { name: 'Bloomberg Market Concepts', issuer: 'Bloomberg', date: 'Oct 2026',
     id: 'fEkaXS1Unb6L6wPZYUfAwLyb',
     url: 'https://portal.bloombergforeducation.com/certificates/fEkaXS1Unb6L6wPZYUfAwLyb' },
   { name: 'Introduction to Data Analytics in Google Cloud', issuer: 'Google Cloud Skills Boost', date: 'Jul 2024',
     id: '9837380',
     url: 'https://www.cloudskillsboost.google/public_profiles/a0ad5eb3-2913-48c8-9632-d2cccebde651/badges/9837380' },
-  { name: 'Introduction to Git and GitHub', issuer: 'Google · Coursera', date: 'Jul 2024',
+  { name: 'Introduction to Git and GitHub', issuer: 'Google', date: 'Jul 2024',
     id: 'PZ2QUNQB35ST',
-    url: 'https://www.coursera.org/account/accomplishments/records/PZ2QUNQB35ST' },
-  { name: 'Software Engineering Job Simulation', issuer: 'Goldman Sachs · Forage', date: 'Mar 2024',
-    id: '3uksNSXnMYwz9hGyy',
-    url: 'https://forage-uploads-prod.s3.amazonaws.com/completion-certificates/Goldman%20Sachs/NPdeQ43o8P9HJmJzg_Goldman%20Sachs_ApweQ9EW6F4KN7Met_1711316877126_completion_certificate.pdf' },
-  { name: 'Cloud Platform Job Simulation', issuer: 'Verizon · Forage', date: 'Mar 2024',
-    id: '7MxLcuGSExR2Cucza', url: '' },
-  { name: 'Foundations: Data, Data, Everywhere', issuer: 'Google · Coursera', date: 'Jul 2022',
-    id: 'LLHDTTSAJF5B',
-    url: 'https://www.coursera.org/account/accomplishments/records/LLHDTTSAJF5B' }
+    url: 'https://www.coursera.org/account/accomplishments/records/PZ2QUNQB35ST' }
 ];
 
 /* ============================== PROJECTS ================================== */
@@ -424,35 +405,25 @@ const PROJECTS = [
     stat: '−36.6% avoidable cost, simulated', tech: ['Python', 'LightGBM', 'FastAPI', 'Prometheus', 'Grafana', 'Playwright'],
     repo: 'https://github.com/jai0812/browserpool' },
 
-  { name: 'SharmaJai Job Portal', cat: 'Full-stack products', featured: '', live: 'https://jobs.sharmajai.com',
-    desc: 'Job search built from employers\' own career sites: 526 sites and 43 job lists checked every 10–30 minutes, de-duplicated into one table, with USCIS H-1B approval history for every US employer and per-user application tracking.',
-    stat: 'Live · ~200k open jobs', tech: ['Python', 'FastAPI', 'SQLite', 'JavaScript', 'Apify'],
-    repo: 'https://github.com/jai0812/job_portal' },
+  { name: 'AI Contract Management', cat: 'NLP & LLMs', featured: '', live: '',
+    desc: 'Proof of concept that turns media contracts into structured, source-traceable terms. I lead extraction: PDF ingestion with layout, table and OCR-quality detection, a Pydantic term schema, and an evaluator that checks every value against a quote on its page.',
+    stat: 'AI architect · team of four', tech: ['Python', 'PyMuPDF', 'Pydantic', 'pytest', 'uv'],
+    repo: '', private: true },
 
   { name: 'Boston Subway Replay', cat: 'Machine learning', featured: '', live: 'https://mbta.sharmajai.com',
     desc: 'Day-ahead arrival forecasts with conformal prediction ranges for Boston\'s Blue, Red and Green Lines, scored on 12.5M real arrivals. Beat the historical baseline on the Red Line; the Green Line loss is reported as measured.',
     stat: '75–82% coverage vs 80% target', tech: ['DuckDB', 'LightGBM', 'Conformal prediction', 'FastAPI', 'React', 'TypeScript'],
     repo: 'https://github.com/jai0812/boston-transit-reliability' },
 
-  { name: 'Boston Restaurant Saturation', cat: 'Machine learning', featured: '', live: '',
-    desc: 'How many restaurants can a Boston neighbourhood support? Census, OpenStreetMap, food-inspection and LODES jobs data feed three LightGBM and kNN models — capacity, underserved cuisines and 24-month survival — behind a what-if map.',
-    stat: '681 block groups scored', tech: ['Python', 'LightGBM', 'GeoPandas', 'FastAPI', 'Next.js'],
-    repo: 'https://github.com/jai0812/boston-restaurant-saturation' },
-
-  { name: 'AI Contract Management', cat: 'NLP & LLMs', featured: '', live: '',
-    desc: 'Proof of concept that turns media contracts into structured, source-traceable terms. I lead extraction: PDF ingestion with layout, table and OCR-quality detection, a Pydantic term schema, and an evaluator that checks every value against a quote on its page.',
-    stat: 'AI architect · team of four', tech: ['Python', 'PyMuPDF', 'Pydantic', 'pytest', 'uv'],
-    repo: '', private: true },
-
-  { name: 'Piano Learn', cat: 'Full-stack products', featured: '', live: 'https://jai0812.github.io/piano-learn/',
-    desc: 'A laptop-keyboard piano with falling tiles, a sampled Yamaha grand, 26 songs at three levels, MIDI import and recording — in a single HTML file.',
-    stat: 'Live · zero dependencies', tech: ['JavaScript', 'Web Audio API', 'Canvas'],
-    repo: 'https://github.com/jai0812/piano-learn' },
-
   { name: 'Hand OA X-ray Synthesis', cat: 'Computer vision', featured: 'case-hand-oa.html',
     desc: 'Class-conditional latent diffusion plus a CycleGAN baseline, built to fix an extreme class imbalance where severe grades were 2.9% of the data.',
     stat: '0.878 → 0.908 AUC', tech: ['PyTorch', 'Diffusion', 'CycleGAN', 'ResNet-18', 'VAE'],
     repo: '' },
+
+  { name: 'SharmaJai Job Portal', cat: 'Full-stack products', featured: '', live: 'https://jobs.sharmajai.com',
+    desc: 'Job search built from employers\' own career sites: 526 sites and 43 job lists checked every 10–30 minutes, de-duplicated into one table, with USCIS H-1B approval history for every US employer and per-user application tracking.',
+    stat: 'Live · ~200k open jobs', tech: ['Python', 'FastAPI', 'SQLite', 'JavaScript', 'Apify'],
+    repo: 'https://github.com/jai0812/job_portal' },
 
   { name: 'Human Activity Recognition on Spark', cat: 'Big data', featured: 'case-harsc.html',
     desc: 'KNN written from scratch on PySpark RDD primitives with zero MLlib, classifying six activities from 561-dimensional sensor data — roughly 21.7 million distance computations.',
@@ -464,10 +435,20 @@ const PROJECTS = [
     stat: '36 pipelines compared', tech: ['scikit-learn', 'imbalanced-learn', 'Pandas'],
     repo: 'https://github.com/jai0812/us-household-disability-prediction' },
 
+  { name: 'Boston Restaurant Saturation', cat: 'Machine learning', featured: '', live: '',
+    desc: 'How many restaurants can a Boston neighbourhood support? Census, OpenStreetMap, food-inspection and LODES jobs data feed three LightGBM and kNN models — capacity, underserved cuisines and 24-month survival — behind a what-if map.',
+    stat: '681 block groups scored', tech: ['Python', 'LightGBM', 'GeoPandas', 'FastAPI', 'Next.js'],
+    repo: 'https://github.com/jai0812/boston-restaurant-saturation' },
+
   { name: 'Lane Advantage in Track & Field', cat: 'Sports analytics', featured: 'case-lane-advantage.html',
     desc: 'Does lane assignment decide sprint races? About 866 elite race entries tested with chi-square, logistic regression, ANOVA and Tukey HSD.',
     stat: 'χ² = 50.6, p = 3×10⁻⁸', tech: ['R', 'tidyverse', 'ANOVA', 'Tukey HSD'],
     repo: 'https://github.com/jai0812/LaneAdvantage-Analytics' },
+
+  { name: 'Piano Learn', cat: 'Full-stack products', featured: '', live: 'https://jai0812.github.io/piano-learn/',
+    desc: 'A laptop-keyboard piano with falling tiles, a sampled Yamaha grand, 26 songs at three levels, MIDI import and recording — in a single HTML file.',
+    stat: 'Live · zero dependencies', tech: ['JavaScript', 'Web Audio API', 'Canvas'],
+    repo: 'https://github.com/jai0812/piano-learn' },
 
   { name: 'Multi-Agent RAG Assistant', cat: 'NLP & LLMs', featured: '',
     desc: 'Question answering over research papers using LLaMA 3 through Ollama, FAISS embeddings, and cosine-similarity scoring to flag likely hallucinations.',

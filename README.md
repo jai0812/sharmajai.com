@@ -1,6 +1,6 @@
 # sharmajai.com
 
-Portfolio of Jai Sharma, data scientist and machine learning engineer in Boston.
+Portfolio of Jai Sharma, AI engineer and applied data scientist in Boston.
 Live at **[sharmajai.com](https://sharmajai.com)**.
 
 A static site with no build step and no dependencies: plain HTML, CSS and
